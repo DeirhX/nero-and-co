@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nero &amp; Co. — After Dark</title>
-  <meta name="description" content="Nero & Co. after dark. One screen, no pages, no reloads — a living room where we design websites with a soul." />
+  <title>Nero &amp; Co. — Games after dark, websites by day</title>
+  <meta name="description" content="Nero & Co. builds games after dark and websites by day. Play Periapsis and Emberflow right in your browser." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/periapsis-wide.webp" />
   <link rel="stylesheet" href="night.css" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌙%3C/text%3E%3C/svg%3E" />
 </head>
@@ -82,20 +83,34 @@
 
     <!-- ================= SCENES ================= -->
 
-    <section class="scene is-active" data-title="Hello">
-      <div class="scene__box scene__box--intro">
-        <p class="eyebrow"><span class="eyebrow__dot"></span> Nero &amp; Co. — the night shift</p>
-        <h1>We design websites<br/>with a <span class="glowword">soul</span>.</h1>
-        <p class="lead">Any kind of website — dreamed up by day, polished by night.
-        Welcome to the studio after closing time: quiet, glowing, and very much awake.</p>
-        <p class="hint">scroll, swipe or press <kbd>↓</kbd> — one room, no pages, no reloads</p>
+    <section class="scene scene--games is-active" data-title="Games">
+      <div class="marquee-head">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> Two games, free in your browser</p>
+        <h1>After dark,<br/>we build <span class="glowword">worlds</span>.</h1>
       </div>
+      <a class="world world--periapsis" href="https://periapsis.bokovka.cz/" target="_blank" rel="noopener">
+        <img class="world__art" src="assets/periapsis-wide.webp" width="1920" height="1080" alt="Three ships crossing a ringed blue planet" />
+        <div class="world__body">
+          <h2>Periapsis</h2>
+          <p>First-person spaceflight in Unreal Engine. Haul, mine, trade and dogfight from inside the cockpit, in a galaxy that keeps moving without you.</p>
+          <span class="world__play">Play Periapsis ↗</span>
+        </div>
+      </a>
+      <a class="world world--emberflow" href="https://crust.bokovka.cz/" target="_blank" rel="noopener">
+        <img class="world__art" src="assets/emberflow-tall.webp" width="1230" height="1696" alt="A tunnel and its relay line running from the base down to a glowing core" />
+        <div class="world__body">
+          <h2>Emberflow</h2>
+          <p>A digging tank game where heat is the enemy. Lay a cooling network and tap the core, solo or online.</p>
+          <span class="world__play">Play Emberflow ↗</span>
+        </div>
+      </a>
     </section>
 
-    <section class="scene" data-title="What we do">
+    <section class="scene" data-title="The day job">
       <div class="scene__box">
-        <p class="eyebrow"><span class="eyebrow__dot"></span> What we do</p>
-        <h2>Any kind of web. <span class="glowword">Really.</span></h2>
+        <p class="eyebrow"><span class="eyebrow__dot"></span> The day job</p>
+        <h2>By day, we build <span class="glowword">websites</span>.</h2>
+        <p class="lead lead--job">Any kind, built with the same care. This is the part you can hire.</p>
         <div class="minis">
           <div class="mini"><span>🏠</span><h3>Business sites</h3><p>First impressions that land on their feet.</p></div>
           <div class="mini"><span>🛒</span><h3>E-commerce</h3><p>Shops that sell while you nap.</p></div>
@@ -188,31 +203,6 @@
       </div>
     </section>
 
-    <section class="scene" data-title="Our games">
-      <div class="scene__box scene__box--games">
-        <p class="eyebrow"><span class="eyebrow__dot"></span> While the clients sleep</p>
-        <h2>We build <span class="glowword">worlds</span>, too.</h2>
-        <div class="games">
-          <a class="game" href="https://periapsis.bokovka.cz/" target="_blank" rel="noopener">
-            <img class="game__art" src="assets/periapsis.webp" width="960" height="540" alt="Three ships crossing a ringed blue planet in Periapsis" />
-            <div class="game__body">
-              <h3>Periapsis</h3>
-              <p>A first-person spaceflight game in Unreal Engine. Haul, mine, trade and dogfight from inside the cockpit.</p>
-              <span class="game__cta">Play in your browser ↗</span>
-            </div>
-          </a>
-          <a class="game" href="https://crust.bokovka.cz/" target="_blank" rel="noopener">
-            <img class="game__art" src="assets/emberflow.webp" width="960" height="540" alt="Emberflow's tunnel and relay line leading down to a glowing core" />
-            <div class="game__body">
-              <h3>Emberflow</h3>
-              <p>A digging tank game where heat is the enemy. Tunnel, lay a cooling network, tap the core. Solo or online.</p>
-              <span class="game__cta">Play in your browser ↗</span>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <section class="scene" data-title="The team">
       <div class="scene__box">
         <p class="eyebrow"><span class="eyebrow__dot"></span> A studio of two</p>
@@ -222,7 +212,7 @@
             <span class="crew__emoji">☕</span>
             <h3>The Human</h3>
             <p class="crew__role">design · code · coffee</p>
-            <p>Designs it, builds it, ships it. Answers emails suspiciously fast, even at this hour.</p>
+            <p>Websites by day, worlds by night. Designs it, builds it, ships it. Answers emails suspiciously fast, even at this hour.</p>
           </div>
           <div class="crew__card">
             <span class="crew__emoji">🌙</span>
