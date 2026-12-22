@@ -6,8 +6,8 @@ Pure HTML/CSS/JS — no build step, no dependencies.
 Two editions:
 
 - **After Dark** (`index.html`) — the main site. One fixed screen with scene navigation and project links.
-  six scenes recompose live around Nero (wheel / swipe / arrow keys / paw dots),
-  email & URL are copy-to-clipboard chips, fireflies included.
+  seven scenes recompose live around Nero (wheel / swipe / arrow keys / paw dots),
+  email is a copy-to-clipboard chip, fireflies included.
   Scene 3 is **the Shapeshifter**: a 3D carousel of seven styled browser windows
   (bakery, law firm, festival, e-shop, kindergarten, SaaS, restaurant) queued left
   and right of center. Spin it by dragging/flicking, clicking a neighbour, the ‹ ›
@@ -46,10 +46,13 @@ netlify deploy --prod --dir .
 
 ## Recent work
 
-Both editions showcase the same three projects: Open Tennis Academy / TK Neridé
-(`neride.bokovka.cz`), Moje první brigáda (`mojeprvnibrigada.cz`) and Moje první pomsta
+Both editions showcase the same projects: Hector Sport Centre (`hector.bokovka.cz`,
+a preview until its April 2027 relaunch), Open Tennis Academy / TK Neridé (`neride.bokovka.cz`), Moje první brigáda (`mojeprvnibrigada.cz`) and Moje první pomsta
 (`mojeprvnipomsta.cz`). In After Dark they are links in scene 4 (`.feature__card`s in
 `index.html`); in Day they are link cards in `#work` (`.work__card`s in `day.html`).
+
+Our own games get a separate scene 5 (`.game`s) and a second grid in Day's `#work`: Periapsis
+(`periapsis.bokovka.cz`) and Emberflow (`crust.bokovka.cz`, repo name Emberward). Art is in `assets/`.
 
 ## Editing
 
