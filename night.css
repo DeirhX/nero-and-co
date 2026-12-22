@@ -580,6 +580,11 @@ a.chip { text-decoration: none; }
 
 /* ---------- responsive ---------- */
 
+/* the work cards reach under Nero's usual corner here, so he sits up by the moon */
+@media (min-width: 901px) and (max-width: 1300px) {
+  .stage[data-scene="4"] { --cat-x: 29vw; --cat-y: -36vh; --cat-s: 0.4; }
+}
+
 @media (max-width: 900px) {
   .minis { grid-template-columns: repeat(2, 1fr); }
   .stage[data-scene="0"] { --cat-x: 34vw; --cat-y: -42vh; --cat-s: 0.6; }
