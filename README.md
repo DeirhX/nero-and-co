@@ -1,13 +1,15 @@
 # Nero & Co. — studio website 🐈‍⬛
 
-Playful landing page for the Nero & Co. web design studio.
+Landing page for Nero & Co.: games after dark, websites by day.
 Pure HTML/CSS/JS — no build step, no dependencies.
 
 Two editions:
 
 - **After Dark** (`index.html`) — the main site. One fixed screen with scene navigation and project links.
-  seven scenes recompose live around Nero (wheel / swipe / arrow keys / paw dots),
+  six scenes recompose live around Nero (wheel / swipe / arrow keys / paw dots),
   email is a copy-to-clipboard chip, fireflies included.
+  Scene 1 is **the games**: Periapsis and Emberflow fill the screen, side by side (stacked on
+  phones). Scene 2 introduces the day job, websites.
   Scene 3 is **the Shapeshifter**: a 3D carousel of seven styled browser windows
   (bakery, law firm, festival, e-shop, kindergarten, SaaS, restaurant) queued left
   and right of center. Spin it by dragging/flicking, clicking a neighbour, the ‹ ›
@@ -51,8 +53,9 @@ a preview until its April 2027 relaunch), Open Tennis Academy / TK Neridé (`ner
 (`mojeprvnipomsta.cz`). In After Dark they are links in scene 4 (`.feature__card`s in
 `index.html`); in Day they are link cards in `#work` (`.work__card`s in `day.html`).
 
-Our own games get a separate scene 5 (`.game`s) and a second grid in Day's `#work`: Periapsis
-(`periapsis.bokovka.cz`) and Emberflow (`crust.bokovka.cz`, repo name Emberward). Art is in `assets/`.
+Our own games lead After Dark (scene 1, `.world`s in `index.html`) and have a second grid in Day's
+`#work`: Periapsis (`periapsis.bokovka.cz`) and Emberflow (`crust.bokovka.cz`, repo name Emberward).
+Art is in `assets/`.
 
 ## Editing
 

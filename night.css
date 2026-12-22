@@ -53,7 +53,7 @@ h3 { font-weight: 600; }
   opacity: 0.9;
   transition: transform 1.2s var(--ease), opacity 1.2s ease;
 }
-.stage[data-scene="6"] .moon { transform: scale(1.15); }
+.stage[data-scene="5"] .moon { transform: scale(1.15); }
 
 .fireflies { position: absolute; inset: 0; pointer-events: none; }
 .fly {
@@ -116,16 +116,6 @@ h3 { font-weight: 600; }
 .lead { color: var(--muted); font-size: clamp(0.95rem, 1.6vw, 1.15rem); max-width: 34em; }
 .lead--small { font-size: 0.95rem; margin-top: 1.4rem; }
 
-.hint {
-  margin-top: 2.4rem; font-size: 0.82rem; letter-spacing: 0.06em;
-  color: var(--muted); opacity: 0.8;
-  animation: bob 2.6s ease-in-out infinite;
-}
-.hint kbd {
-  font-family: inherit; border: 1px solid var(--muted); border-radius: 6px;
-  padding: 0.05em 0.45em; margin: 0 0.15em;
-}
-@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
 
 /* ---------- scenes ---------- */
 
@@ -154,6 +144,57 @@ h3 { font-weight: 600; }
 .scene.is-active > .scene__box > *:nth-child(2) { transition-delay: 0.28s; }
 .scene.is-active > .scene__box > *:nth-child(3) { transition-delay: 0.40s; }
 .scene.is-active > .scene__box > *:nth-child(4) { transition-delay: 0.52s; }
+
+/* ---------- scene 0: the games, full screen ---------- */
+
+.scene.scene--games {
+  padding: 0; align-items: stretch;
+  display: grid; grid-template-columns: 3fr 2fr;
+}
+.stage[data-scene="0"] .moon { opacity: 0; }
+.marquee-head {
+  position: absolute; z-index: 2; pointer-events: none;
+  top: clamp(5rem, 13vh, 8.5rem); left: clamp(1.7rem, 4vw, 4rem);
+  text-shadow: 0 2px 30px rgba(5, 8, 16, 0.75);
+}
+.marquee-head .eyebrow { color: var(--cream); }
+.marquee-head h1 { font-size: clamp(2.6rem, 6vw, 5.4rem); }
+.world {
+  position: relative; overflow: hidden; display: flex; align-items: flex-end;
+  color: var(--text); text-decoration: none; background: #080c12;
+}
+.world__art {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  transition: transform 1.4s var(--ease);
+}
+.world--periapsis .world__art { object-position: 58% 50%; }
+.world--emberflow .world__art { height: 80%; object-position: 60% 100%; }
+.world:hover .world__art, .world:focus-visible .world__art { transform: scale(1.035); }
+.world::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(to top, #080c12 4%, rgba(8, 12, 18, 0.82) 24%, transparent 48%);
+}
+.world--periapsis::after {
+  background:
+    linear-gradient(to top, rgba(8, 12, 18, 0.95) 4%, rgba(8, 12, 18, 0.7) 26%, transparent 52%),
+    linear-gradient(to bottom, rgba(8, 12, 18, 0.55), transparent 45%);
+}
+.world--emberflow::after { background: linear-gradient(to top, #080c12 20%, transparent 40%); }
+.world__body { position: relative; z-index: 1; padding: 0 2rem clamp(1.6rem, 5vh, 3.2rem) clamp(1.7rem, 4vw, 4rem); }
+.world--periapsis .world__body { padding-right: 9rem; }
+.world--emberflow .world__body { padding-left: 2.4rem; padding-right: 4.5rem; }
+.world h2 { font-size: clamp(1.7rem, 3.2vw, 2.7rem); margin-bottom: 0.4rem; }
+.world p { max-width: 32em; font-size: clamp(0.92rem, 1.2vw, 1.05rem); color: #c9c4d0; margin-bottom: 1.1rem; }
+.world__play {
+  display: inline-block; font-weight: 700; padding: 0.6em 1.4em; border-radius: 999px;
+  background: var(--accent); color: var(--night);
+  transition: box-shadow 0.25s ease, transform 0.25s var(--ease);
+}
+.world:hover .world__play, .world:focus-visible .world__play {
+  transform: translateY(-2px); box-shadow: 0 0 30px rgba(255, 197, 61, 0.5);
+}
+.world:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.lead--job { margin-top: 0.8rem; }
 
 /* ---------- scene 1: services minis ---------- */
 
@@ -199,24 +240,7 @@ h3 { font-weight: 600; }
 .scene__box--work .feature { grid-template-columns: 1fr 1fr; }
 .scene__box--work .feature__card--slot { grid-column: 1 / -1; }
 
-/* ---------- scene 4: games ---------- */
-
-.scene__box--games { max-width: 900px; }
-.games { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; margin-top: 1.6rem; }
-.game {
-  display: block; overflow: hidden; color: inherit; text-decoration: none;
-  background: var(--panel); border: 1px solid rgba(255, 255, 255, 0.07);
-  border-radius: var(--radius);
-  transition: border-color 0.25s ease, transform 0.25s var(--ease);
-}
-.game:hover, .game:focus-visible { border-color: rgba(255, 197, 61, 0.55); transform: translateY(-4px); }
-.game__art { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
-.game__body { padding: 1.1rem 1.3rem 1.3rem; }
-.game h3 { font-size: 1.25rem; margin-bottom: 0.3rem; }
-.game p { font-size: 0.92rem; color: var(--muted); margin-bottom: 0.7rem; }
-.game__cta { font-size: 0.88rem; font-weight: 600; color: var(--accent); }
-
-/* ---------- scene 5: crew ---------- */
+/* ---------- scene 4: crew ---------- */
 
 .crew { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; margin-top: 1.6rem; }
 .crew__card {
@@ -462,13 +486,12 @@ a.chip { text-decoration: none; }
   will-change: transform;
 }
 
-.stage[data-scene="0"] { --cat-x: 27vw; --cat-y: 6vh;  --cat-s: 1;    --cat-r: 0deg; }
+.stage[data-scene="0"] { --cat-x: 4vw; --cat-y: 39vh; --cat-s: 0.42; --cat-r: 0deg; }
 .stage[data-scene="1"] { --cat-x: 33vw; --cat-y: 30vh; --cat-s: 0.55; --cat-r: -6deg; }
 .stage[data-scene="2"] { --cat-x: -38vw; --cat-y: 31vh; --cat-s: 0.45; --cat-r: 7deg; }
 .stage[data-scene="3"] { --cat-x: 34vw; --cat-y: 40vh; --cat-s: 0.62; --cat-r: 0deg; }
-.stage[data-scene="4"] { --cat-x: 38vw; --cat-y: 38vh; --cat-s: 0.5;  --cat-r: -5deg; }
-.stage[data-scene="5"] { --cat-x: 34vw; --cat-y: 8vh;  --cat-s: 0.78; --cat-r: 4deg; }
-.stage[data-scene="6"] { --cat-x: 0vw;  --cat-y: 31vh; --cat-s: 0.6;  --cat-r: 0deg; }
+.stage[data-scene="4"] { --cat-x: 34vw; --cat-y: 8vh;  --cat-s: 0.78; --cat-r: 4deg; }
+.stage[data-scene="5"] { --cat-x: 0vw;  --cat-y: 31vh; --cat-s: 0.6;  --cat-r: 0deg; }
 
 .nero { width: 100%; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .nero { animation: catFloat 5.5s ease-in-out infinite; }
@@ -490,7 +513,7 @@ a.chip { text-decoration: none; }
 .nero__pupil { transition: transform 0.12s ease-out; }
 
 .nero__bowtie { opacity: 0; transform-box: fill-box; transform-origin: center; transform: scale(0.4); transition: opacity 0.4s ease 0.6s, transform 0.5s var(--ease) 0.6s; }
-.stage[data-scene="6"] .nero__bowtie { opacity: 1; transform: scale(1); }
+.stage[data-scene="5"] .nero__bowtie { opacity: 1; transform: scale(1); }
 
 /* speech bubble */
 .bubble {
@@ -538,12 +561,11 @@ a.chip { text-decoration: none; }
 
 @media (max-width: 900px) {
   .minis { grid-template-columns: repeat(2, 1fr); }
-  .stage[data-scene="0"] { --cat-x: 0vw; --cat-y: 34vh; --cat-s: 0.5; }
+  .stage[data-scene="0"] { --cat-x: 34vw; --cat-y: -42vh; --cat-s: 0.6; }
   .stage[data-scene="1"] { --cat-x: 30vw; --cat-y: 40vh; --cat-s: 0.4; }
   .stage[data-scene="2"] { --cat-x: -32vw; --cat-y: 43vh; --cat-s: 0.32; }
   .stage[data-scene="3"] { --cat-x: 36vw; --cat-y: 47vh; --cat-s: 0.45; }
-  .stage[data-scene="4"] { --cat-x: 36vw; --cat-y: 47vh; --cat-s: 0.4; }
-  .stage[data-scene="5"] { --cat-x: 30vw; --cat-y: 42vh; --cat-s: 0.45; }
+  .stage[data-scene="4"] { --cat-x: 30vw; --cat-y: 42vh; --cat-s: 0.45; }
   .scene__box { margin-left: 0; }
   .scene { padding-top: 5rem; padding-right: 3.2rem; }
   h1 { font-size: clamp(1.9rem, 8vw, 2.6rem); }
@@ -553,23 +575,40 @@ a.chip { text-decoration: none; }
   .scene__box--work .feature__emoji { font-size: 1.5rem; }
   .scene__box--work .feature__card p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 0.4rem; }
   .scene__box--work .feature { grid-template-columns: 1fr; }
-  .games { gap: 0.8rem; margin-top: 1.2rem; }
   .crew { grid-template-columns: 1fr; gap: 0.8rem; }
   .crew__card { padding: 1.1rem 1.2rem; }
   .dots { right: 14px; }
 }
 
+/* games stack when the screen is narrow or upright */
+@media (max-width: 760px), (max-aspect-ratio: 1/1) {
+  .scene.scene--games { grid-template-columns: 1fr; grid-template-rows: auto 1fr 1fr; }
+  .marquee-head { position: relative; top: auto; left: auto; padding: 5rem 1.2rem 1rem; }
+  .marquee-head h1 { font-size: clamp(2rem, 9vw, 4rem); }
+  .marquee-head .eyebrow { margin-bottom: 0.5rem; font-size: 0.7rem; }
+  .world .world__body { padding: 0 3.4rem 1.2rem 1.2rem; }
+  .world--emberflow .world__art { height: 78%; object-position: 50% 100%; }
+  .world::after { background: linear-gradient(to top, rgba(8, 12, 18, 0.96) 12%, rgba(8, 12, 18, 0.6) 50%, transparent 85%); }
+  .world--emberflow::after { background: linear-gradient(to top, #080c12 22%, rgba(8, 12, 18, 0.55) 48%, transparent 66%); }
+  .world p { font-size: 0.88rem; line-height: 1.45; margin-bottom: 0.7rem; }
+  .world__play { font-size: 0.88rem; }
+}
+@media (max-width: 760px) and (max-height: 740px) {
+  .world p, .lead--job { display: none; }
+}
+/* phones held sideways */
+@media (max-height: 500px) {
+  .world p { display: none; }
+  .stage[data-scene="0"] { --cat-x: 4vw; --cat-y: 32vh; --cat-s: 0.35; }
+}
+
 @media (max-width: 640px) {
-  .games { grid-template-columns: 1fr; }
-  .game__art { aspect-ratio: 5 / 2; }
-  .game__body { padding: 0.7rem 1rem 0.8rem; }
-  .game p { font-size: 0.84rem; line-height: 1.45; margin-bottom: 0.35rem; }
   .car-track { height: 405px; }
   .b-title { font-size: 1.15rem; }
 }
 
 @media (max-width: 640px) and (max-height: 740px) {
-  .scene__box--work .feature__card p, .game p { display: none; }
+  .scene__box--work .feature__card p { display: none; }
 }
 
 @media (max-height: 820px) {
@@ -577,11 +616,12 @@ a.chip { text-decoration: none; }
 }
 
 @media (max-height: 640px) {
-  .hint { display: none; }
   .mini p { display: none; }
+  .marquee-head { top: 4.4rem; }
+  .marquee-head h1 { font-size: 2.3rem; }
+  .marquee-head .eyebrow { margin-bottom: 0.4rem; }
   .show__drag { display: none; }
-  .scene__box--work .feature__card p, .game p { display: none; }
-  .game__art { aspect-ratio: 3 / 1; }
+  .scene__box--work .feature__card p { display: none; }
   .car-track { height: 270px; }
   .browser__page { min-height: 0; }
   .scene__box--show h2 { font-size: 1.5rem; }

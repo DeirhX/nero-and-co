@@ -145,6 +145,8 @@ const meows = [
   "purrrr…",
   "*slow blink* (that means I like you)",
   "websites with a soul. I checked personally.",
+  "I chased an asteroid once. it won.",
+  "the core is warm. I would nap there.",
   "the moon is my desk lamp.",
   "mrrrOW! (translation: hire us)",
 ];
