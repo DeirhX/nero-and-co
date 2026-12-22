@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="Georgia, 'Times New Roman', serif">
+<style>
+text { font-size: 21px; font-weight: 700; }
+.tag text { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+.beam { animation: sweep 5s ease-in-out infinite alternate; }
+@keyframes sweep { from { transform: translateY(0); } to { transform: translateY(200px); } }
+@media (prefers-reduced-motion: reduce) { .beam { animation: none; transform: translateY(110px); } }
+</style>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b7cfa"/><stop offset=".55" stop-color="#3b4fd0"/><stop offset="1" stop-color="#1b2478"/></linearGradient></defs>
+<rect width="640" height="430" rx="28" fill="url(#b)"/>
+<path d="M0 28Q0 0 28 0H400L0 400Z" fill="#fff" opacity=".07"/>
+<rect x="66" y="158" width="46" height="214" rx="4" fill="#ff6f61"/><rect x="66" y="172" width="46" height="5" fill="#fff" opacity=".35"/><rect x="66" y="350" width="46" height="5" fill="#fff" opacity=".35"/><text transform="translate(96.0 338) rotate(-90)" fill="#2a0d0a">Babička</text>
+<rect x="116" y="196" width="36" height="176" rx="4" fill="#f5f7ff"/><rect x="116" y="210" width="36" height="5" fill="#fff" opacity=".35"/><rect x="116" y="350" width="36" height="5" fill="#fff" opacity=".35"/><text transform="translate(141.0 338) rotate(-90)" fill="#1b2478">R.U.R.</text>
+<rect x="156" y="134" width="50" height="238" rx="4" fill="#7a5cf0"/><rect x="156" y="148" width="50" height="5" fill="#fff" opacity=".35"/><rect x="156" y="350" width="50" height="5" fill="#fff" opacity=".35"/><text transform="translate(188.0 338) rotate(-90)" fill="#fff">Dracula</text>
+<rect x="210" y="208" width="34" height="164" rx="4" fill="#ffc857"/><rect x="210" y="222" width="34" height="5" fill="#fff" opacity=".35"/><rect x="210" y="350" width="34" height="5" fill="#fff" opacity=".35"/><text transform="translate(234.0 338) rotate(-90)" fill="#3a2600">Emma</text>
+<rect x="248" y="120" width="54" height="252" rx="4" fill="#2ec4b6"/><rect x="248" y="134" width="54" height="5" fill="#fff" opacity=".35"/><rect x="248" y="350" width="54" height="5" fill="#fff" opacity=".35"/><text transform="translate(282.0 338) rotate(-90)" fill="#05302c">Krakatit</text>
+<rect x="306" y="182" width="38" height="190" rx="4" fill="#b197fc"/><rect x="306" y="196" width="38" height="5" fill="#fff" opacity=".35"/><rect x="306" y="350" width="38" height="5" fill="#fff" opacity=".35"/><text transform="translate(332.0 338) rotate(-90)" fill="#21104f">Walden</text>
+<rect x="348" y="146" width="52" height="226" rx="4" fill="#3b6fe0"/><rect x="348" y="160" width="52" height="5" fill="#fff" opacity=".35"/><rect x="348" y="350" width="52" height="5" fill="#fff" opacity=".35"/><text transform="translate(381.0 338) rotate(-90)" fill="#fff">Moby-Dick</text>
+<g transform="rotate(9 412 372)"><rect x="412" y="180" width="36" height="192" rx="4" fill="#f28ab2"/><rect x="412" y="194" width="36" height="5" fill="#fff" opacity=".35"/><rect x="412" y="350" width="36" height="5" fill="#fff" opacity=".35"/><text transform="translate(437.0 338) rotate(-90)" fill="#3b0a20">Faust</text></g>
+<rect x="482" y="186" width="44" height="186" rx="4" fill="#ff9f5a"/><rect x="482" y="200" width="44" height="5" fill="#fff" opacity=".35"/><rect x="482" y="350" width="44" height="5" fill="#fff" opacity=".35"/><text transform="translate(511.0 338) rotate(-90)" fill="#3a1700">Švejk</text>
+<rect x="530" y="140" width="48" height="232" rx="4" fill="#e8dfcf"/><rect x="530" y="154" width="48" height="5" fill="#fff" opacity=".35"/><rect x="530" y="350" width="48" height="5" fill="#fff" opacity=".35"/><text transform="translate(561.0 338) rotate(-90)" fill="#2d2620">Frankenstein</text>
+<rect x="44" y="372" width="552" height="15" rx="5" fill="#ffd8a8"/>
+<g class="beam"><rect x="44" y="140" width="552" height="26" fill="#7df9ff" opacity=".18"/><rect x="44" y="151" width="552" height="4" fill="#7df9ff" opacity=".9"/></g>
+<path d="M24 66V40Q24 24 40 24H66M574 24H600Q616 24 616 40V66M24 364V390Q24 406 40 406H66M616 364V390Q616 406 600 406H574" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="7" stroke-linecap="round"/>
+<rect x="244" y="116" width="62" height="256" rx="7" fill="none" stroke="#fff" stroke-width="4"/>
+<g class="tag"><path d="M264.0 96h22l-11 14z" fill="#fff"/><rect x="145.0" y="30" width="260" height="67" rx="14" fill="#fff"/>
+<text x="275.0" y="58" text-anchor="middle" fill="#1b2478">Krakatit, Karel Čapek</text>
+<text x="275.0" y="83" text-anchor="middle" fill="#4a5080" style="font-size:17px;font-weight:500">Living room, shelf 2</text></g>
+</svg>

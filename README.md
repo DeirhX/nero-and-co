@@ -6,11 +6,11 @@ Pure HTML/CSS/JS — no build step, no dependencies.
 Two editions:
 
 - **After Dark** (`index.html`) — the main site. One fixed screen with scene navigation and project links.
-  six scenes recompose live around Nero (wheel / swipe / arrow keys / paw dots),
+  Seven scenes recompose live around Nero (wheel / swipe / arrow keys / paw dots),
   email is a copy-to-clipboard chip, fireflies included.
   Scene 1 is **the games**: Periapsis and Emberflow fill the screen, side by side (stacked on
-  phones). Scene 2 introduces the day job, websites.
-  Scene 3 is **the Shapeshifter**: a 3D carousel of seven styled browser windows
+  phones). Scene 2 is **Shelfie**, our Android app. Scene 3 introduces the day job,
+  websites. Scene 4 is **the Shapeshifter**: a 3D carousel of seven styled browser windows
   (bakery, law firm, festival, e-shop, kindergarten, SaaS, restaurant) queued left
   and right of center. Spin it by dragging/flicking, clicking a neighbour, the ‹ ›
   arrows, ← → keys, sideways trackpad scroll, or the "spin it" chip — it also idles
@@ -50,11 +50,12 @@ netlify deploy --prod --dir .
 
 Both editions showcase the same projects: Hector Sport Centre (`hector.bokovka.cz`,
 a preview until its April 2027 relaunch), Open Tennis Academy / TK Neridé (`neride.bokovka.cz`), Moje první brigáda (`mojeprvnibrigada.cz`) and Moje první pomsta
-(`mojeprvnipomsta.cz`). In After Dark they are links in scene 4 (`.feature__card`s in
+(`mojeprvnipomsta.cz`). In After Dark they are links in scene 5 (`.feature__card`s in
 `index.html`); in Day they are link cards in `#work` (`.work__card`s in `day.html`).
 
 Our own games lead After Dark (scene 1, `.world`s in `index.html`) and have a second grid in Day's
 `#work`: Periapsis (`periapsis.bokovka.cz`) and Emberflow (`crust.bokovka.cz`, repo name Emberward).
+Shelfie (Android, in private testing, so no link yet) is scene 2 (`.scene__box--app`) and a card in the same Day grid.
 Art is in `assets/`.
 
 ## Editing
