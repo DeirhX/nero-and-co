@@ -315,6 +315,8 @@ a { color: inherit; }
 .work__heading { margin-top: 3.4rem; font-size: 1.7rem; }
 .work--games { margin-top: 1.4rem; }
 .work__card--you { grid-column: 1 / -1; }
+.work__card--app { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+.work__card--app .work__thumb { background: none; height: auto; aspect-ratio: 640 / 430; }
 .work__emoji { font-size: 3.8rem; animation: float 5s ease-in-out infinite; }
 .work__thumb--dashed {
   background: transparent; border-bottom: none; margin: 14px 14px 0;
@@ -427,7 +429,7 @@ a { color: inherit; }
 
 @media (max-width: 640px) {
   .nav__links { display: none; }
-  .cards, .steps, .work, .team { grid-template-columns: 1fr; }
+  .cards, .steps, .work, .team, .work__card--app { grid-template-columns: 1fr; }
   .section { padding: 4rem 0; }
   .btn--big { font-size: 1rem; }
 }
